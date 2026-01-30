@@ -1,0 +1,30 @@
+body { background: #f8f9fa; }
+/* .navbar-brand { font-weight: 600; }
+.card { box-shadow: 0 1px 3px rgba(0,0,0,0.06); }
+.container { max-width: 1000px; }
+.form-error { color: #b94a48; } */
+
+
+.mobile-drawer {
+  position: fixed;
+  top: 0;
+  right: -280px;
+  width: 280px;
+  height: 100vh;
+  background: #fff;
+  z-index: 2000;
+  transition: right 0.3s ease-in-out;
+  box-shadow: -2px 0 10px rgba(0,0,0,0.15);
+}
+
+.mobile-drawer.open {
+  right: 0;
+}
+
+.drawer-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+  z-index: 1500;
+}
+
